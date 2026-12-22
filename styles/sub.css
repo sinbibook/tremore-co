@@ -1,0 +1,1000 @@
+@charset "UTF-8";
+/*** 서브 ***/
+/* 서브 비주얼 */
+.sub_visual {
+  height: 550px;
+  position: relative;
+}
+.sub_visual > .txt_box {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% + 22.5px);
+  padding: 0 10px;
+  box-sizing: border-box;
+  transform: translateY(-50%);
+  text-shadow: 1px 1px 1px rgb(0 0 0 / 20%);
+  text-align: center;
+}
+.sub_visual h3 {
+  font-size: 57px;
+  line-height: 1.36;
+  font-weight: 600;
+  font-family: var(--font-en-main);
+  color: #fff;
+}
+.sub_visual p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+}
+.sub_wide_visual.visual .visual_txt {
+  top: calc(50% + 45px);
+}
+.sub_wide_visual.visual .visual_txt .arw {
+  margin: 30px 0 0;
+}
+
+/* 서브 카테고리 */
+.sub_cate_wrap {
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+.sub_cate_wrap ul {
+  font-size: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.sub_cate_wrap ul li {
+  font-size: 15px;
+  line-height: 3.66;
+  padding: 0 1.33em;
+  display: inline-block;
+  vertical-align: middle;
+  position: relative;
+}
+.sub_cate_wrap ul li.on {
+  /* 현재 객실·시설 표시. 취소선(line-through)은 "없는 객실"처럼 보여서 밑줄로 바꿨다 */
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+.sub_img_bnr li {
+  font-size: 0;
+}
+.sub_img_bnr li + li {
+  margin-top: 100px;
+}
+.sub_img_bnr li .img,
+.sub_img_bnr li .txt {
+  display: inline-block;
+  vertical-align: middle;
+  box-sizing: border-box;
+}
+.sub_img_bnr li .img {
+  width: 70%;
+  height: 600px;
+}
+.sub_img_bnr li .txt {
+  width: calc(30% + 50px);
+  position: relative;
+  z-index: 1;
+}
+.sub_img_bnr li:nth-of-type(odd) .txt {
+  margin-left: -50px;
+}
+.sub_img_bnr li:nth-of-type(even) .txt {
+  text-align: right;
+  margin-right: -50px;
+}
+/* 부대시설: 사진 옆 글 없이 사진만, 짝수 줄은 오른쪽 */
+.sub_img_bnr.no_txt li:nth-of-type(even) {
+  text-align: right;
+}
+.sub_img_bnr li .txt strong {
+  font-size: 50px;
+  line-height: 0.9;
+  color: #ccc;
+  font-family: var(--font-en-main), var(--font-ko-main);
+}
+.sub_img_bnr li .txt p {
+  font-family: var(--font-ko-sub);
+  font-size: 12px;
+  margin-top: 0.7em;
+  line-height: 1.5;
+  opacity: 0.4;
+}
+.sub_wide_bnr {
+  background-size: cover;
+  height: 600px;
+  margin-top: 100px;
+}
+
+/* 테이블 */
+.table_box {
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+.table_default {
+  border-collapse: collapse;
+  border-top: 2px solid var(--color-primary);
+  border-bottom: 2px solid #ddd;
+  table-layout: fixed;
+}
+.table_default th,
+.table_default td {
+  font-family: var(--font-ko-sub);
+  font-size: 13px;
+  letter-spacing: -0.3px;
+  padding: 10px 0;
+  color: #888;
+  word-break: break-all;
+  transition: all 0.2s;
+  vertical-align: middle;
+  text-align: center;
+  box-sizing: border-box;
+  border-right: 1px solid #dcdcdc;
+  border-bottom: 1px solid #dcdcdc;
+}
+.table_default strong {
+  font-weight: 600;
+  color: #333;
+}
+.table_default .bg {
+  background: #fafafa;
+}
+.table_default tr:hover td {
+  color: #333;
+}
+.table_default thead th:last-of-type,
+.table_default tbody td:last-of-type {
+  border-right: 0;
+}
+.table_default thead th:nth-of-type(1),
+.table_default tbody td:nth-of-type(1) {
+  width: 120px;
+}
+.table_default thead th:nth-of-type(3),
+.table_default tbody td:nth-of-type(3) {
+  width: 200px;
+}
+.table_default thead th:nth-of-type(4),
+.table_default tbody td:nth-of-type(4) {
+  width: 70px;
+}
+.table_default tbody td:nth-of-type(1) {
+  font-size: 15px;
+  color: #333;
+}
+.table_text {
+  font-family: var(--font-ko-sub);
+  font-size: 13px;
+  padding: 20px 15px;
+  color: #666;
+}
+.table_text li {
+  line-height: 1.5;
+}
+.table_text li:before {
+  content: '';
+  display: inline-block;
+  vertical-align: middle;
+  width: 2px;
+  height: 2px;
+  background: #666;
+  border-radius: 100%;
+  margin-right: 5px;
+}
+.table_text li + li {
+  margin-top: 5px;
+}
+.table_text strong {
+  font-weight: 600;
+}
+.table_box .btn_wrap {
+  text-align: center;
+}
+.table_box .btn_wrap .btn_reserve {
+  font-size: 16px;
+  line-height: 2.8em;
+  padding: 0 1.875em;
+  margin-top: 2.3em;
+  border: 1px solid var(--color-secondary);
+  background: var(--color-secondary);
+  color: #fff;
+  transition: all 0.5s;
+  display: inline-block;
+}
+.table_box .btn_wrap .btn_reserve:hover {
+  background: #fff;
+  color: var(--color-secondary);
+}
+@media only screen and (max-width: 1450px) {
+  /* 테이블 */
+  .table_default th,
+  .table_default td {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 1200px) {
+  /* 서브 이미지 레이아웃 */
+  .sub_img_bnr li + li {
+    margin-top: 90px;
+  }
+  .sub_img_bnr li .img {
+    height: 400px;
+  }
+  .sub_img_bnr li .txt strong {
+    font-size: 45px;
+  }
+  .sub_wide_bnr {
+    height: 550px;
+    margin-top: 90px;
+  }
+}
+@media only screen and (max-width: 1023px) {
+  /* 서브 비주얼 */
+  .sub_visual {
+    height: 400px;
+  }
+  .sub_visual > .txt_box {
+    top: 50%;
+  }
+  .sub_visual h3 {
+    font-size: 50px;
+  }
+  .sub_visual p {
+    font-size: 15px;
+  }
+  .sub_wide_visual.visual .visual_txt {
+    top: 50%;
+  }
+
+  /* 서브 카테고리 */
+  .sub_cate_wrap ul li {
+    font-size: 14px;
+  }
+
+  /* 서브 이미지 레이아웃 */
+  .sub_img_bnr li + li {
+    margin-top: 80px;
+  }
+  .sub_img_bnr li .img {
+    height: 350px;
+  }
+  .sub_img_bnr li .txt strong {
+    font-size: 40px;
+  }
+  .sub_wide_bnr {
+    height: 450px;
+    margin-top: 80px;
+  }
+
+  /* 테이블 */
+  .table_box {
+    margin-top: 0px;
+    margin-bottom: 80px;
+  }
+  .table_box.for_pc {
+    display: none;
+  }
+  .table_box.for_m {
+    display: block;
+  }
+  .table_box.for_m .table_default thead th {
+    background: #fafafa;
+  }
+}
+@media only screen and (max-width: 860px) {
+  /* 서브 비주얼 */
+  .sub_visual {
+    height: 300px;
+  }
+  .sub_visual h3 {
+    font-size: 40px;
+  }
+  .sub_visual p {
+    font-size: 13px;
+  }
+
+  /* 서브 카테고리 */
+  .sub_cate_wrap ul li {
+    font-size: 13px;
+  }
+
+  /* 서브 이미지 레이아웃 */
+  .sub_img_bnr li + li {
+    margin-top: 50px;
+  }
+  .sub_img_bnr li .img {
+    height: 250px;
+  }
+  .sub_img_bnr li .txt strong {
+    font-size: 35px;
+  }
+  .sub_img_bnr li .txt p {
+    font-size: 12px;
+  }
+  .sub_wide_bnr {
+    height: 350px;
+    margin-top: 50px;
+  }
+
+  /* 테이블 */
+  .table_box {
+    margin-top: 30px;
+    margin-bottom: 40px;
+  }
+  .table_default thead th:nth-of-type(1),
+  .table_default tbody td:nth-of-type(1),
+  .table_default thead th:nth-of-type(2),
+  .table_default tbody td:nth-of-type(2),
+  .table_default thead th:nth-of-type(3),
+  .table_default tbody td:nth-of-type(3) {
+    width: 50px;
+  }
+  .table_default tbody td:nth-of-type(1) {
+    font-size: 13px;
+  }
+  .table_box .btn_wrap .btn_reserve {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 640px) {
+  /* 서브 비주얼 */
+  .sub_visual {
+    height: 200px;
+  }
+  .sub_visual h3 {
+    font-size: 30px;
+  }
+  .sub_visual p {
+    font-size: 12px;
+  }
+
+  /* 서브 카테고리 */
+  .sub_cate_wrap ul {
+    padding: 10px 0;
+  }
+  .sub_cate_wrap ul li {
+    font-size: 12px;
+    line-height: 2;
+  }
+
+  /* 서브 이미지 레이아웃 */
+  .sub_img_bnr li + li {
+    margin-top: 30px;
+  }
+  .sub_img_bnr li .img {
+    height: 180px;
+  }
+  .sub_img_bnr li .txt {
+    width: calc(30% + 60px);
+  }
+  .sub_img_bnr li:nth-of-type(odd) .txt {
+    margin-left: -60px;
+  }
+  .sub_img_bnr li:nth-of-type(even) .txt {
+    margin-right: -60px;
+  }
+  .sub_img_bnr li .txt strong {
+    font-size: 25px;
+  }
+  .sub_img_bnr li .txt p {
+    font-size: 10px;
+  }
+  .sub_wide_bnr {
+    height: 250px;
+    margin-top: 30px;
+  }
+
+  /* 테이블 */
+  .table_box {
+    margin-top: 20px;
+    margin-bottom: 50px;
+  }
+  .table_default thead th:nth-of-type(1),
+  .table_default tbody td:nth-of-type(1) {
+    width: 100px;
+  }
+  .table_default thead th,
+  .table_default tbody td,
+  .table_default thead th:nth-of-type(2),
+  .table_default tbody td:nth-of-type(2),
+  .table_default thead th:nth-of-type(3),
+  .table_default tbody td:nth-of-type(3),
+  .table_default thead th:nth-of-type(4),
+  .table_default tbody td:nth-of-type(4) {
+    width: auto;
+  }
+  .table_box .btn_wrap .btn_reserve {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 479px) {
+  /* 서브 비주얼 */
+  .sub_visual {
+    height: 86px;
+  }
+  .sub_visual h3 {
+    font-size: 22px;
+  }
+  .sub_visual p {
+    font-size: 11px;
+  }
+
+  /* 테이블 */
+  .table_default th,
+  .table_default td {
+    font-size: 12px;
+  }
+  .table_default thead th:nth-of-type(1),
+  .table_default tbody td:nth-of-type(1) {
+    width: 60px;
+  }
+}
+
+/* about */
+.about_txt {
+  font-family: var(--font-ko-sub);
+  font-size: 13px;
+  line-height: 1.53;
+  text-align: center;
+  margin: 40px 0 0;
+}
+.about_img {
+  margin: 20px auto 0;
+  position: relative;
+  z-index: 0;
+  padding-bottom: 70px;
+}
+.about_img:before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 63.5%;
+  background: #eaeaea;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+}
+.about_img ul {
+  padding: 0 14px;
+  box-sizing: border-box;
+  font-size: 0;
+}
+.about_img ul li {
+  width: calc(33.3% - 1.33%);
+  display: inline-block;
+}
+.about_img ul li + li {
+  margin-left: 2%;
+}
+/* 4장 이상이면 3칸씩 줄바꿈 — 줄 첫 칸은 왼쪽을 맞추고 줄 사이를 띄운다 */
+.about_img ul li:nth-child(3n + 1) {
+  margin-left: 0;
+}
+.about_img ul li:nth-child(n + 4) {
+  margin-top: 2%;
+}
+/* 조각컷이 없으면 줄을 숨기고, 소개 글과 아래 배너 사이 간격만 남긴다 */
+.about_img.is_empty {
+  display: none;
+}
+.about_img.is_empty + .about_bnr {
+  margin-top: 70px;
+}
+.about_img ul li img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+.about_bnr li {
+  overflow: hidden;
+  font-size: 0;
+}
+.about_bnr li > div {
+  display: inline-block;
+  width: 50%;
+  vertical-align: middle;
+}
+.about_bnr li .img {
+  height: 600px;
+}
+.about_bnr li .txt {
+  height: 100%;
+  text-align: center;
+}
+.about_bnr li .txt > div {
+  vertical-align: middle;
+  text-align: center;
+}
+.about_bnr li .txt strong {
+  font-size: 50px;
+  line-height: 1.16;
+  font-weight: 600;
+  display: block;
+  font-family: var(--font-en-main), var(--font-ko-main);
+}
+.about_bnr li .txt p {
+  font-family: var(--font-ko-sub);
+  font-size: 16px;
+  line-height: 1.5;
+  margin-top: 10px;
+  opacity: 0.7;
+}
+.about_wide_bnr {
+  height: 500px;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-position: 50% 0;
+  /* 원본은 1920px 배너를 전제로 background-size 가 없었다.
+     백오피스 업로드 이미지는 크기가 제각각이라 cover 로 폭을 채운다 */
+  background-size: cover;
+  display: table;
+  width: 100%;
+}
+.about_wide_bnr > div {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: center;
+  text-shadow: 1px 1px 1px rgb(0 0 0 / 30%);
+}
+.about_wide_bnr strong {
+  font-size: 50px;
+  line-height: 1.38;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #fff;
+  font-family: var(--font-en-main), var(--font-ko-main);
+}
+.about_wide_bnr p {
+  font-family: var(--font-ko-sub);
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+}
+
+@media only screen and (max-width: 1200px) {
+  .about_bnr li .img {
+    height: 450px;
+  }
+  .about_bnr li .txt strong {
+    font-size: 45px;
+  }
+  .about_bnr li .txt p {
+    font-size: 15px;
+  }
+  .about_wide_bnr {
+    height: 400px;
+  }
+  .about_wide_bnr strong {
+    font-size: 45px;
+  }
+  .about_wide_bnr p {
+    font-size: 15px;
+  }
+}
+@media only screen and (max-width: 1023px) {
+  .about_img {
+    padding-bottom: 60px;
+  }
+  .about_bnr li .img {
+    height: 400px;
+  }
+  .about_bnr li .txt strong {
+    font-size: 40px;
+  }
+  .about_bnr li .txt p {
+    font-size: 14px;
+  }
+  .about_wide_bnr {
+    height: 350px;
+    background-attachment: inherit;
+    background-position: 50%;
+  }
+  .about_wide_bnr strong {
+    font-size: 40px;
+  }
+  .about_wide_bnr p {
+    font-size: 14px;
+  }
+}
+@media only screen and (max-width: 860px) {
+  .about_img {
+    padding-bottom: 40px;
+  }
+  .about_img.is_empty + .about_bnr {
+    margin-top: 40px;
+  }
+  .about_bnr li .img {
+    height: 300px;
+  }
+  .about_bnr li .txt strong {
+    font-size: 30px;
+  }
+  .about_bnr li .txt p {
+    font-size: 13px;
+  }
+  .about_wide_bnr {
+    height: 300px;
+  }
+  .about_wide_bnr strong {
+    font-size: 35px;
+  }
+  .about_wide_bnr p {
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 640px) {
+  .about_img {
+    padding-bottom: 20px;
+  }
+  .about_bnr li .img {
+    height: 250px;
+  }
+  .about_bnr li .txt strong {
+    font-size: 25px;
+  }
+  .about_bnr li .txt p {
+    font-size: 12px;
+  }
+  .about_wide_bnr {
+    height: 200px;
+  }
+  .about_wide_bnr strong {
+    font-size: 30px;
+  }
+  .about_wide_bnr p {
+    font-size: 12px;
+  }
+}
+@media only screen and (max-width: 479px) {
+  .about_bnr li .img {
+    height: 150px;
+  }
+  .about_bnr li .txt strong {
+    font-size: 20px;
+  }
+  .about_bnr li .txt p {
+    font-size: 11px;
+  }
+  .about_wide_bnr {
+    height: 130px;
+  }
+  .about_wide_bnr strong {
+    font-size: 20px;
+  }
+  .about_wide_bnr p {
+    font-size: 11px;
+  }
+}
+.room_img_box .title_box {
+  margin-bottom: 40px;
+}
+.room_img_box .title_box:before,
+.room_img_box .title_box h3:before {
+  display: none;
+}
+
+.room_floorplan {
+  padding: 90px 0;
+  border-top: 1px solid #e5e5e5;
+}
+.room_floorplan .title_box {
+  margin-bottom: 40px;
+}
+.room_floorplan .title_box:before,
+.room_floorplan .title_box h3:before {
+  display: none;
+}
+.room_floorplan .floorplan_img {
+  text-align: center;
+}
+.room_floorplan .floorplan_img img {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* special */
+.special_txt {
+  font-family: var(--font-ko-sub);
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 40px auto;
+  padding: 0 10px;
+  word-break: keep-all;
+  color: #666;
+  text-align: center;
+}
+
+@media only screen and (max-width: 1023px) {
+  .special_txt {
+    font-size: 13px;
+  }
+}
+
+/* reservation */
+.sub4_1 {
+  counter-reset: section;
+}
+.reservation_box {
+  font-size: 0;
+  margin-bottom: 100px;
+}
+.reservation_box:nth-of-type(1) {
+  margin-top: 30px;
+}
+.reservation_box dt,
+.reservation_box dd {
+  font-family: var(--font-ko-sub);
+  display: inline-block;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+.reservation_box dt {
+  font-size: 35px;
+  line-height: 0.9;
+  width: 400px;
+  color: #333;
+  font-family: var(--font-en-main);
+}
+.reservation_box dt img {
+  /* dt 는 400px 고정 폭 → 업로드 이미지가 크면 칸을 넘친다 */
+  max-width: 100%;
+  height: auto;
+}
+.reservation_box dt p {
+  margin-top: -0.85em;
+  padding-left: 0.57em;
+  font-size: inherit;
+  line-height: inherit;
+}
+.reservation_box dt p:before {
+  counter-increment: section;
+  content: '0' counter(section) ',';
+  font-size: 30px;
+  color: #fff;
+  display: block;
+}
+.reservation_box dd {
+  width: calc(100% - 400px);
+  padding-left: 100px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #666;
+}
+.reservation_box dd .table_box {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+.reservation_box dd .table_box .btn_wrap .btn_reserve {
+  font-size: 13px;
+}
+
+@media only screen and (max-width: 1450px) {
+  .reservation_box dt {
+    width: 300px;
+  }
+  .reservation_box dd {
+    width: calc(100% - 300px);
+    padding-left: 50px;
+  }
+}
+@media only screen and (max-width: 1200px) {
+  .reservation_box dd .for_pc {
+    display: none;
+  }
+  .reservation_box dd .for_m {
+    display: block;
+  }
+}
+@media only screen and (max-width: 860px) {
+  .sub4_1 .inner {
+    padding: 0;
+  }
+  .reservation_box {
+    margin-bottom: 50px;
+  }
+  .reservation_box dt,
+  .reservation_box dd {
+    width: 100%;
+  }
+  .reservation_box dd {
+    padding: 20px;
+  }
+  .reservation_box dt {
+    font-size: 30px;
+  }
+  .reservation_box dt p:before {
+    font-size: 25px;
+  }
+}
+@media only screen and (max-width: 640px) {
+  .reservation_box {
+    margin-bottom: 30px;
+  }
+}
+
+/* travel */
+.travel_list {
+  margin: 40px auto 0;
+}
+.travel_list ul {
+  font-size: 0;
+  counter-reset: section;
+  overflow: hidden;
+  /* 같은 행 항목끼리 높이를 맞춘다 → 설명글 유무·줄 수와 무관하게
+     구분선(em 의 border-bottom) 이 같은 높이에 온다 */
+  display: flex;
+  flex-wrap: wrap;
+}
+.travel_list ul li {
+  width: calc(50% - 2%);
+  margin-bottom: 100px;
+  word-break: keep-all;
+  /* 설명글이 짧아도 em 을 li 바닥으로 밀기 위해 세로 flex */
+  display: flex;
+  flex-direction: column;
+}
+.travel_list ul li:nth-of-type(2n) {
+  margin-left: 4%;
+}
+.travel_list ul li img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.travel_list ul li strong {
+  font-size: 20px;
+  line-height: 1.45;
+  padding: 0.5em 0;
+  display: block;
+}
+.travel_list ul li strong:before {
+  counter-increment: section;
+  content: '0' counter(section) '.';
+  font-size: inherit;
+  color: inherit;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 5px;
+}
+.travel_list ul li p {
+  font-family: var(--font-ko-sub);
+  font-size: 13px;
+  line-height: 1.53;
+  color: #666;
+  /* 남는 세로 공간을 p 가 차지하고, em 은 margin-top:auto 로 바닥에 붙는다 */
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+.travel_list ul li p span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.66;
+  margin-top: 0.5em;
+  color: #666;
+}
+.travel_list ul li p em {
+  font-size: 12px;
+  padding: 1.25em 0 1.66em;
+  font-weight: 400;
+  border-bottom: 1px solid #ddd;
+  color: var(--color-secondary);
+  display: block;
+  text-align: right;
+  margin-top: auto;
+}
+/* image description 없을 때도 한 줄 높이만큼 여백 확보 (옆 항목과 정렬) */
+.travel_list ul li p em:empty::before {
+  content: '\00a0';
+}
+
+@media only screen and (max-width: 860px) {
+  .travel_list ul li {
+    width: calc(50% - 1%);
+    margin-bottom: 80px;
+  }
+  .travel_list ul li:nth-of-type(2n) {
+    margin-left: 2%;
+  }
+}
+@media only screen and (max-width: 640px) {
+  .travel_list ul li {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .travel_list ul li:nth-of-type(2n) {
+    margin-left: 0;
+  }
+  .travel_list ul li strong {
+    font-size: 18px;
+  }
+}
+
+/* traffic */
+.sub_traffic .sub_cont {
+  width: 1400px;
+  margin: 0 auto 150px;
+}
+.map {
+  margin: 40px 0 0;
+}
+.map_info {
+  word-break: keep-all;
+}
+.map_info strong {
+  font-family: var(--font-ko-sub);
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 1.875em 0 10px;
+  text-align: left;
+  display: block;
+}
+.map_info dl {
+  border-top: 1px solid #e5e5e5;
+  padding-top: 30px;
+}
+.map_info dl dt {
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 500;
+  color: #333;
+}
+.map_info dl dd {
+  font-family: var(--font-ko-sub);
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 10px;
+  color: #666;
+}
+.map_info dl dd + dt {
+  margin-top: 30px;
+}
+@media only screen and (max-width: 1450px) {
+  .sub_traffic .sub_cont {
+    width: 100%;
+  }
+  .map_info {
+    padding: 0 30px;
+  }
+}
+@media only screen and (max-width: 860px) {
+  .sub_traffic .sub_cont {
+    margin: 0 auto 100px;
+  }
+  .map_info {
+    padding: 0 20px;
+  }
+  .map_info strong {
+    font-size: 15px;
+  }
+  .map_info dl dt {
+    font-size: 15px;
+  }
+}
+@media only screen and (max-width: 640px) {
+  .sub_traffic .sub_cont {
+    margin: 0 auto 50px;
+  }
+  .map_info dl dt {
+    font-size: 14px;
+  }
+  .map_info dl dd {
+    font-size: 12px;
+  }
+}
+
+/* room-list 하단 외경 이미지 */
+.wide_img img {
+  max-width: 100%;
+}
+/* 이미지 없을 때(No-Image placeholder)는 영역 가로 꽉 차게 */
+.wide_img img.empty-image-placeholder {
+  width: 100%;
+}
